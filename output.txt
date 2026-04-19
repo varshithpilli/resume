@@ -1,0 +1,257 @@
+
+%-------------------------
+% Resume in Latex
+% Author : Varshith Pilli
+% cc: Jake Gutierrez
+% License : MIT
+%------------------------
+
+% ================= IMPORTS AND MACROS START =================
+
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+
+% \usepackage[empty]{fullpage}
+% \addtolength{\oddsidemargin}{-0.5in}
+% \addtolength{\evensidemargin}{-0.5in}
+% \addtolength{\textwidth}{1in}
+% \addtolength{\topmargin}{-.5in}
+% \addtolength{\textheight}{1.0in}
+
+\usepackage[
+  left=0.75in,
+  right=0.75in,
+  top=0.75in,
+  bottom=0.75in
+]{geometry}
+
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\usepackage{fontawesome5}
+\usepackage{calc}
+\usepackage[pscoord]{eso-pic}
+\newcommand{\AND}{\unskip
+    \cleaders\copy\ANDbox\hskip\wd\ANDbox
+    \ignorespaces
+}
+\newsavebox\ANDbox
+\sbox\ANDbox{}
+\let\hrefWithoutArrow\href
+\renewcommand{\href}[2]{\hrefWithoutArrow{#1}{#2 \raisebox{.15ex}{\footnotesize \faExternalLink*}}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+\pdfgentounicode=1
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% ================== IMPORTS AND MACROS END ==================
+
+
+
+% ====================== RESUME START ========================
+\begin{document}
+
+
+% ====================== HEADER START ========================
+
+\begin{center}
+    \textbf{\Huge \scshape Varshith Pilli}
+\end{center}
+
+\begin{center}    
+    \small
+    \mbox{{\color{black}\footnotesize\faMapMarker*}\hspace*{0.13cm}Chennai, India}%
+    \kern 0.25 cm%
+    \AND%
+    \kern 0.25 cm%
+    \mbox{\hrefWithoutArrow{mailto:var@varzone.in}{\color{black}{\footnotesize\faEnvelope[regular]}\hspace*{0.13cm}var@varzone.in}}%
+    \kern 0.25 cm%
+    \AND%
+    \kern 0.25 cm%
+    \mbox{\hrefWithoutArrow{tel:+918978930678}{\color{black}{\footnotesize\faPhone*}\hspace*{0.13cm}+91 89789 30678}}%
+    \kern 0.25 cm%
+    \AND%
+    \kern 0.25 cm%
+    \mbox{\hrefWithoutArrow{https://linkedin.com/in/varshith-pilli/}{\color{black}{\footnotesize\faLinkedinIn}\hspace*{0.13cm}varshith-pilli}}%
+    \kern 0.25 cm%
+    \AND%
+    \kern 0.25 cm%
+    \mbox{\hrefWithoutArrow{https://github.com/varshithpilli/}{\color{black}{\footnotesize\faGithub}\hspace*{0.13cm}varshithpilli}}%
+\end{center}
+
+% ======================= HEADER END =========================
+
+
+
+% ===================== SUMMARY START ========================
+
+\section{Summary}
+  \resumeSubHeadingListStart
+Computer Science student and backend developer with hands-on experience building and deploying cloud-based applications on AWS. Proficient in most modern development tools and enterprise preferred technologies, with experience designing and building RESTful APIs with secure JWT authentication. Currently exploring and building projects that try to solve student focused problems. Co-led an 11-member team through a university research project, coordinating experimentation and collaboration.
+  \resumeSubHeadingListEnd
+
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+          \textbf{Programming}{: Python, C/C++, Java, Go} \\
+    \vspace{1mm}
+     \textbf{Technologies}{: AWS, PostgresQL, MongoDB, FastAPI, Flask} \\
+    \vspace{1mm}
+     \textbf{Tools}{: Docker, Linux, Git, Postman} \\
+    }}
+ \end{itemize}
+
+% ====================== SUMMARY END ==========================
+
+
+
+% ==================== EXPERIENCE START =======================
+
+\section{Experience}
+  \resumeSubHeadingListStart
+        \resumeSubheading
+      {Research Intern}{Jun 2025 - Aug 2025}
+      {VIT Chennai}{Chennai, IN}
+      \resumeItemListStart
+        \resumeItem{Co-led a team of 11 in experimenting with solutions, resolving key challenges in data scraping, data storage and model fine-tuning.}
+        \resumeItem{Engineered a knowledge pipeline using entity-relationship triplets to efficiently represent and utilize information for knowledge retrieval.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+% ====================== EXPERIENCE END =======================
+
+
+
+% ===================== PROJECTS START ========================
+
+\section{Projects}
+    \resumeSubHeadingListStart
+      
+    
+    \resumeSubheading
+      {Constitutioner - Legal Assistant}{\href{https://github.com/varshithpilli/constitutioner}{github}}
+      {{}}{{}}
+      \resumeItemListStart
+      \vspace{-4mm}
+        \resumeItem{Built a RAG-based legal retrieval system by processing, chunking, and vectorizing the Indian Constitution using PineconeDB, cutting query response time by 30\%.}
+        \resumeItem{Integrated OpenRouter API with a custom GUI/CLI to stream real-time, context-aware LLM responses, enhancing user accessibility.}
+        \resumeItem{Implemented minimal prompt engineering and guard railing to minimize LLM hallucinations and preventing malicious requests improving the quality and reliability of the response.}
+      \resumeItemListEnd
+
+    \vspace{1mm}
+
+    \resumeSubheading
+      {Conversate - Interactive conversations with docs}{\href{https://github.com/varshithpilli/conversate}{github}}
+      {{}}{{}}
+      \resumeItemListStart
+      \vspace{-4mm}
+        \resumeItem{Developed a document conversational application using a FastAPI backend, with AWS as the infrastructure for compute, storage and model integration.}
+        \resumeItem{Designed cloud-native file handling by storing uploaded documents in Amazon S3 using hashed filenames to prevent duplication and ensure consistency, integrating AWS services via boto3.}
+        \resumeItem{Implemented the backend compute primarily for AWS EC2 to reduce the latency of multiple lambda calls, and the overhead caused due to the image-extracters.}
+      \resumeItemListEnd
+
+    \vspace{1mm}
+
+      
+    % \resumeSubheading
+    %   {Linear Algebra Toolkit}{\href{https://github.com/varshithpilli/Lin-Alg}{github}}
+    %   {}{}
+    %   \resumeItemListStart
+    %   \vspace{-4mm}
+    %     \resumeItem{Architected a Flask backend with 10+ linear algebra APIs, reducing calculation time by 40\% for end-users.}
+    %     \resumeItem{Delivered well-documented, modular REST endpoints that provide step-by-step solutions, enabling easy third-party integration.}
+    %   \resumeItemListEnd
+    % \resumeSubHeadingListEnd
+
+% ====================== PROJECTS END =========================
+
+
+
+% ===================== EDUCATION START =======================
+
+\section{Education}
+  \resumeSubHeadingListStart
+    
+    \vspace{-2mm}
+    \resumeSubheading
+      {Vellore Institute of Technology, Chennai}{Aug 2023 - Present}
+      {Bachelor of Technology in CSE (spl. CPS) - 9.04}{Chennai, IN}
+
+    \vspace{-2mm}
+    \resumeSubheading
+      {Bhashyam College of Education}{Jun 2021 - May 2023}
+      {Secondary Education - 95.1}{Guntur, IN}
+
+  \resumeSubHeadingListEnd
+
+% ====================== EDUCATION END ========================
+
+
+
+% ================= CERTIFICATIONS START ======================
+
+% \section{Certifications}
+%  \begin{itemize}[leftmargin=0.15in, label={}]
+%     \small{\item{
+%     \vspace{1mm}
+%      \textbf{Supervised Machine Learning: Regression and Classification}{ - Stanford University - Issued Jun 2025} \\
+%      \vspace{1mm}
+%      \textbf{Generative AI with Large Language Models}{ - DeepLearning.AI - Expected Dec 2025} \\
+%      \vspace{1mm}
+%      \textbf{Advanced Learning Algorithms}{ - DeepLearning.AI - Expected Dec 2025} \\
+%      \vspace{1mm}
+%     }}
+%  \end{itemize}
+
+% ================= CERTIFICATIONS END ======================
+
+
+\end{document}
+% ====================== RESUME END =========================

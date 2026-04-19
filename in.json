@@ -1,0 +1,67 @@
+{
+  "name": "Varshith Pilli",
+  "location": "Chennai, India",
+  "mail": "var@varzone.in",
+  "mobile": "+91 89789 30678",
+  "linkedin-link": "https://linkedin.com/in/varshith-pilli/",
+  "linkedin-text": "varshith-pilli",
+  "github-link": "https://github.com/varshithpilli/",
+  "github-text": "varshithpilli",
+
+  "summary": "Computer Science student and backend developer with hands-on experience building and deploying cloud-based applications on AWS. Proficient in most modern development tools and enterprise preferred technologies, with experience designing and building RESTful APIs with secure JWT authentication. Currently exploring and building projects that try to solve student focused problems. Co-led an 11-member team through a university research project, coordinating experimentation and collaboration.",
+  
+  "skills": {
+    "programming": ["Python", "C/C++", "Java", "Go"],
+    "technologies": ["AWS", "PostgresQL", "MongoDB", "FastAPI", "Flask"],
+    "tools": ["Docker", "Linux", "Git", "Postman"]
+  },
+
+  "experience": [
+    {
+      "title": "Research Intern",
+      "duration": "Jun 2025 - Aug 2025",
+      "company": "VIT Chennai",
+      "location": "Chennai, IN",
+      "points": [
+        "Co-led a team of 11 in experimenting with solutions, resolving key challenges in data scraping, data storage and model fine-tuning.",
+        "Engineered a knowledge pipeline using entity-relationship triplets to efficiently represent and utilize information for knowledge retrieval."
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "Constitutioner - Legal Assistant",
+      "link": "https://github.com/varshithpilli/constitutioner",
+      "points": [
+        "Built a RAG-based legal retrieval system by processing, chunking, and vectorizing the Indian Constitution using PineconeDB, cutting query response time by 30%.",
+        "Integrated OpenRouter API with a custom GUI/CLI to stream real-time, context-aware LLM responses, enhancing user accessibility.",
+        "Implemented minimal prompt engineering and guard railing to minimize LLM hallucinations and preventing malicious requests improving the quality and reliability of the response."
+      ]
+    },
+    {
+      "name": "Conversate - Interactive conversations with docs",
+      "link": "https://github.com/varshithpilli/conversate",
+      "points": [
+        "Developed a document conversational application using a FastAPI backend, with AWS as the infrastructure for compute, storage and model integration.",
+        "Designed cloud-native file handling by storing uploaded documents in Amazon S3 using hashed filenames to prevent duplication and ensure consistency, integrating AWS services via boto3.",
+        "Implemented the backend compute primarily for AWS EC2 to reduce the latency of multiple lambda calls, and the overhead caused due to the image-extracters."
+      ]
+    }
+  ],
+
+  "education": [
+    {
+      "institution": "Vellore Institute of Technology, Chennai",
+      "duration": "Aug 2023 - Present",
+      "degree": "Bachelor of Technology in CSE (spl. CPS) - 9.04",
+      "location": "Chennai, IN"
+    },
+    {
+      "institution": "Bhashyam College of Education",
+      "duration": "Jun 2021 - May 2023",
+      "degree": "Secondary Education - 95.1",
+      "location": "Guntur, IN"
+    }
+  ]
+}
